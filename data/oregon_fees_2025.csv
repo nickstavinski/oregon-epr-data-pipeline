@@ -1,0 +1,10 @@
+material_class,plan_high_fee_cents_lb,final_fee_cents_lb,source_id
+Printing and Writing Paper,1.0,4.0,S15
+Glass and Ceramics,14.4,11.0,S15
+Metal,23.8,14.6,S15
+Paper/Fiber,8.5,7.6,S15
+Plastic - Rigid,53.8,45.5,S15
+Plastic - Flexible,113.4,76.7,S15
+Plastic - Other,49.7,50.5,S15
+Wood and Other Organic Materials,210.0,108.0,S15
+Overall Average,22.6,23.1,S15

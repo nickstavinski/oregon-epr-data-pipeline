@@ -1,0 +1,217 @@
+material_2016,material_2023,class_2016,class_2023,pct_2016,pct_2023,status
+Cardboard/brown bags,Cardboard/brown bags,Paper,Paper,0.025733727999497878,0.03604782904711038,same class
+Waxed corrugated cardboard,Waxed corrugated cardboard,Paper,Paper,0.0021084540108543197,0.001390952596528666,same class
+Hi grade paper,Hi-grade paper,Paper,Paper,0.009348484512593746,0.00383771275574008,same class
+Newspaper,Newspaper,Paper,Paper,0.004122338592204778,0.0013119791593840398,same class
+Magazines,Magazines,Paper,Paper,0.005513321832818926,0.0029394710354595627,same class
+Hardcover books,Hardcover books,Paper,Paper,0.000619782066448707,0.0011948331575009695,same class
+Plastic deposit water,Plastic deposit water,Plastic,Plastic,0.0005524365651859769,0.000445776564604983,same class
+Bulky rigid plastic products,Bulky rigid plastic products,Plastic,Plastic,0.013842271881297184,0.015068798074793156,same class
+Plastic grocery/merchandise bags,Plastic grocery/merchandise bags,Plastic,Plastic,0.0017124944542173694,0.0011573741468549436,same class
+Plastic beverage pouches,Plastic beverage pouches,Plastic,Plastic,4.586547346445754e-05,7.164671950264217e-05,same class
+Grass clippings,Grass clippings,Other organics,Other organics,0.005104740349485353,0.005523693055062335,same class
+Leaves / weeds,Leaves & weeds,Other organics,Other organics,0.013562377168028444,0.008455259614921277,same class
+Stumps,Stumps,Other organics,Other organics,0.00023659830538719088,0.0003809695113545399,same class
+Clean sawn lumber,Clean sawn lumber,Other organics,Other organics,0.023869097386271493,0.03572213893292367,same class
+Clean engineered wood,Clean engineered wood,Other organics,Other organics,0.014764969691149784,0.025478179950977863,same class
+Other painted lumber,Other painted lumber,Other organics,Other organics,0.017517779938091702,0.03519839313977411,same class
+Chemically-treated lumber,Chemically-treated Lumber,Other organics,Other organics,0.007787852193006935,0.0109077535719613,same class
+Wood furniture,Wood Furniture,Other organics,Other organics,0.017766636101435574,0.0178768825001631,same class
+Other wood products,Other Wood Products,Other organics,Other organics,0.0029269695992846334,0.002945757801364743,same class
+Mixed wood / materials,Mixed Wood/Materials,Other organics,Other organics,0.026639105053320563,0.014967712673917534,same class
+Non-packaged bakery goods,Non-packaged bakery goods,Other organics,Other organics,0.00688633788686758,0.002441341870604941,same class
+Packaged bakery goods,Packaged bakery goods,Other organics,Other organics,0.008509257858600489,0.005246738866336026,same class
+Unpackaged veg edible,Unpackaged veg edible,Other organics,Other organics,0.02190183362257144,0.011987905256427143,same class
+Unpackaged veg nonedible,Unpackaged veg nonedible,Other organics,Other organics,0.054532273012983905,0.025275671021564566,same class
+Packaged other vegetative food,Packaged other vegetative food,Other organics,Other organics,0.02704844000859244,0.009449409805460518,same class
+Mixed unpackaged foods,Mixed unpackaged foods,Other organics,Other organics,0.007769003556569152,0.02049999359267008,same class
+"Packaged meat, eggs","Packaged meat, eggs",Other organics,Other organics,0.008181326748900507,0.004336121313161935,same class
+Packaged dairy,Packaged dairy,Other organics,Other organics,0.003892248554995532,0.0021605664831801114,same class
+Mixed packaged foods,Mixed packaged foods,Other organics,Other organics,0.0038765124797887616,0.027103462607349225,same class
+Automotive Tires,Automotive Tires,Other organics,Other organics,0.0006624193749946177,0.0012981847404200074,same class
+Other tires,Other tires,Other organics,Other organics,0.00020121411338366375,0.0007455793136486172,same class
+Other rubber products,Other rubber products,Other organics,Other organics,0.0046349636504193995,0.006072864150870298,same class
+Disposable diapers,Disposable diapers,Other organics,Other organics,0.03987232125616755,0.019288076867648305,same class
+Carpet,Carpet,Other organics,Other organics,0.017730260235921606,0.011316024826037155,same class
+Rugs,Rugs,Other organics,Other organics,0.004789578840828174,0.0046369859752257705,same class
+Other carpet/rug pad,Other carpet/rug pad,Other organics,Other organics,0.0015065247667375953,0.0002713996668282523,same class
+Asphalt roofing - recyclable,Asphalt roofing - recyclable,Other organics,Other organics,0.03562709702606548,0.031166672334004098,same class
+Asphalt roofing - nonrecyclable,Asphalt roofing - nonrecyclable,Other organics,Other organics,0.001101942500506283,0.005948209534883917,same class
+Furniture (mixed material),Furniture (mixed material),Other organics,Other organics,0.009878820066959915,0.025789469825284836,same class
+Compostable other organics,Compostable other organics,Other organics,Other organics,0.009855983784943036,0.007177320445373777,same class
+Non-compostable other organics,Non-compostable other organics,Other organics,Other organics,0.008315700516289421,0.02290448828160769,same class
+Fluorescent tubes,Fluorescent tubes,Glass,Hazardous materials,3.693079935746727e-05,1.799717182696263e-05,moved
+Other nonrecyclable glass,Other nonrecyclable glass,Glass,Glass,0.007344605403137581,0.0035865695414502336,same class
+Other Aluminum curbside OK,Other aluminum curbside OK,Metal,Metal,0.0003655845408001479,0.0005902404887784345,same class
+Large Aluminum not curbside OK,Large aluminum not curbside OK,Metal,Metal,0.0003825305911748808,0.00047139577971647275,same class
+Nonferrous Metal curbside-OK,Nonferrous Metal curbside-OK,Metal,Metal,0.00022091033702936923,0.001580066046285702,same class
+Nonferrous Metal not curbside-OK,Nonferrous Metal not curbside-OK,Metal,Metal,0.0010072625953713966,0.0027749431910387397,same class
+Other steel cans,Other steel cans,Metal,Metal,0.004738734856968674,0.003961891319590201,same class
+White goods,White goods,Metal,Metal,0.0002486302444505825,0.0018195694312468033,same class
+Used oil filters,Used oil filters,Metal,Metal,0.000204899321002768,0.0005206701152481948,same class
+Empty aerosol cans,Empty aerosol cans,Metal,Metal,0.0008743171824639591,0.0007459339612545912,same class
+Other ferrous metal curb-OK,Other ferrous metal curb-OK,Metal,Metal,0.007877688688858195,0.011611356998725605,same class
+Other ferrous metal not curb-OK,Other ferrous metal not curb-OK,Metal,Metal,0.006445509782643472,0.008201655135170821,same class
+Mixed ferrous/non-ferr. curb-OK,Mixed ferrous/non-ferr. curb-OK,Metal,Metal,0.0005236882665937786,0.0008151475922094512,same class
+Mixed ferrous/non-ferr. not curb-OK,Mixed ferrous/non-ferr. not curb-OK,Metal,Metal,0.0008060562534874801,0.0009825153974122507,same class
+TVs,TVs,Metal,"Electronics, small appliances",0.0012450457989493305,0.000715267538123815,moved
+Printers,Printers,Metal,"Electronics, small appliances",0.0007396423750295783,0.000846331971225979,moved
+Computer mice+keyboards,Computer mice+keyboards,Metal,"Electronics, small appliances",4.245202026199391e-05,2.7519585792396404e-05,moved
+Microwaves,Microwaves,Metal,"Electronics, small appliances",0.0005191877297807742,0.0011991141128768208,moved
+Small Appliances-non electronic,Small appliances-non electronic,Metal,"Electronics, small appliances",0.005112942736876886,0.0054991990706020856,moved
+"Rock, concrete, brick","Rock, concrete, brick",Other inorganics,Other inorganics,0.0161610006921534,0.019405748606212126,same class
+"Pet litter, animal feces",Pet Litter / Animal Feces,Other inorganics,Other inorganics,0.03776097639713309,0.032471211630065895,same class
+Gypsum wallboard NEW,Gypsum wallboard - new,Other inorganics,Other inorganics,0.006415354727787977,0.008836182023992207,same class
+Gypsum wallboard OLD,Gypsum wallboard - old,Other inorganics,Other inorganics,0.02722611957600882,0.022404728562743823,same class
+Fiberglass Insulation,Fiberglass Insulation,Other inorganics,Other inorganics,0.0058186516198382165,0.003120860109742073,same class
+Other miscellaneous inorganics,Other miscellaneous Inorganics,Other inorganics,Other inorganics,0.02499238792215142,0.01664298959078256,same class
+Dry-cell batteries,Dry-cell batteries,Hazardous materials,Hazardous materials,0.0003830082618583418,0.0006016730711420898,same class
+Motor oil,Motor Oil,Hazardous materials,Hazardous materials,8.757430941630085e-05,0.0011638403730495222,same class
+Other flammables,Other flammables,Hazardous materials,Hazardous materials,0.0001005953130776268,0.0002911325869165327,same class
+Pesticides / herbicides,Pesticides/herbicides,Hazardous materials,Hazardous materials,0.00015299075692180755,0.00019078868078951946,same class
+Corrosive cleaners,Corrosive cleaners,Hazardous materials,Hazardous materials,0.000126146451945227,0.00021001899040159626,same class
+Asbestos,Asbestos,Hazardous materials,Hazardous materials,0.0,0.00011672032536462726,same class
+Compressed gas cylinders,Compressed gas cylinders,Hazardous materials,Hazardous materials,8.368396022596637e-05,0.00010333301105385864,same class
+Other hazardous chemicals,Other hazardous chemicals,Hazardous materials,Hazardous materials,0.0005619142961339155,0.0006883455394724082,same class
+Water and Residue (Contamination),Water and Residue (Contamination),Water and residue,Water and residue,0.07924035625786985,0.06016467061640396,same class
+Wine boxes,,Paper,,4.325218330111831e-05,,2016 only
+Low grade Not OK With ONP,,Paper,,0.009196234836662076,,2016 only
+Gable top (milk) cartons,,Paper,,0.00038894328824714923,,2016 only
+Aseptic drink boxes,,Paper,,0.0002906919312164858,,2016 only
+Other Polycoated paper,,Paper,,0.007598392877475895,,2016 only
+"Non-compost., non-recycl. paper",,Paper,,0.011698310839250436,,2016 only
+Low grade OK With ONP,,Paper,,0.00917786464169699,,2016 only
+Other compostable nonrecycl. paper,,Paper,,0.023692669206361306,,2016 only
+Deposit plastic soft drink/beer bottles,,Plastic,,0.0004426734485648509,,2016 only
+"Plastic deposit in 2018 (juice, etc)",,Plastic,,0.0009186323611895888,,2016 only
+No-deposit plastic beverage bots.,,Plastic,,0.001128064018471517,,2016 only
+Other plastic bottles,,Plastic,,0.003319210519496246,,2016 only
+5 Gallon buckets/ Flower Pots,,Plastic,,0.00133414576761694,,2016 only
+"Plastic tubs, curb-OK 8oz to 4 gal",,Plastic,,0.0012127076842586612,,2016 only
+"Other RPCs - tubs, etc.",,Plastic,,0.005109579818757597,,2016 only
+Plastic bev. bots. <8oz or >5 gal,,Plastic,,2.2247971709009405e-05,,2016 only
+Small tubs 6+oz but <8oz,,Plastic,,0.00017788332501095445,,2016 only
+Bulky other rigid plastic packaging,,Plastic,,0.0008676834491116611,,2016 only
+All other rigid plastic packaging,,Plastic,,0.008929160738328857,,2016 only
+Polyurethane foam carpet pad,,Plastic,,0.002855603020771248,,2016 only
+Other rigid plastic products,,Plastic,,0.008923363724174443,,2016 only
+Mixed plastic / materials,,Plastic,,0.007741882856817657,,2016 only
+Plastic other film recyclable,,Plastic,,0.012990359150891901,,2016 only
+Plastic garbage bags,,Plastic,,0.007393378763275931,,2016 only
+Plastic film- other nonrecyclable,,Plastic,,0.009157319418901824,,2016 only
+"Small prunings under 2""",,Other organics,,0.003912606642955247,,2016 only
+"Large prunings over 2""",,Other organics,,0.001838739107732776,,2016 only
+Reusable lumber: unpainted,,Other organics,,0.010044806077747293,,2016 only
+Cedar shakes and shingles,,Other organics,,0.0022625479787455943,,2016 only
+Reusable lumber: painted,,Other organics,,0.006388937503777303,,2016 only
+Wood pallets and crates,,Other organics,,0.014723702796886458,,2016 only
+"Unpkg edible meat, eggs, dairy",,Other organics,,0.007548589429363319,,2016 only
+Unpkg nonedible animal food-related,,Other organics,,0.006448714430677065,,2016 only
+Other textiles,,Other organics,,0.021469021994579614,,2016 only
+Mixed textile / material,,Other organics,,0.009583768551424355,,2016 only
+Matresses & box springs,,Other organics,,0.005130437772164905,,2016 only
+Paper composite ceiling tiles,,Other organics,,0.0027988587298148774,,2016 only
+Deposit beverage glass,,Glass,,0.003266848289335416,,2016 only
+Deposit beverage glass in 2018,,Glass,,0.0010377736183623287,,2016 only
+Other clear beverage bottles,,Glass,,0.001767621459465512,,2016 only
+Other colored beverage bottles,,Glass,,0.0015054127719645823,,2016 only
+Clear container glass,,Glass,,0.0035209903753270423,,2016 only
+Colored container glass,,Glass,,0.0003180678212868189,,2016 only
+Flat window glass,,Glass,,0.004510399973478412,,2016 only
+Compact fluorescent lights,,Glass,,2.0930417141009544e-05,,2016 only
+Deposit aluminum bev. cans,,Metal,,0.0010068514599739123,,2016 only
+Deposit Alum. In 2018,,Metal,,0.0001255510230813576,,2016 only
+Other Aluminum bev. cans,,Metal,,1.0399994595436217e-05,,2016 only
+Aluminum foil / food trays,,Metal,,0.0008298480905300401,,2016 only
+Steel/Bimetal Deposit Cans,,Metal,,2.4622770621681125e-06,,2016 only
+Steel/Bimetal Deposit 2018,,Metal,,2.20396063286534e-05,,2016 only
+Steel/Bimetal Other Bev. Cans,,Metal,,8.243687049140222e-06,,2016 only
+Mixed Metal / Material,,Metal,,0.01406498312667615,,2016 only
+Computers CPU Units,,Metal,,6.234054397931315e-05,,2016 only
+Computer monitor CRTs,,Metal,,6.09916869984641e-05,,2016 only
+Other consumer elect./brown goods,,Metal,,0.0019937554209526476,,2016 only
+"Soil, sand, dirt",,Other inorganics,,0.02011020255097923,,2016 only
+"""MEDICAL WASTES""",,Medical waste,,0.007769748349562061,,2016 only
+Lead-acid batteries,,Hazardous materials,,0.0005598004051798308,,2016 only
+Latex paint,,Hazardous materials,,0.0019087900545098136,,2016 only
+Oil paints,,Hazardous materials,,8.092128064998622e-05,,2016 only
+Mercury-containing items,,Hazardous materials,,1.083259310018834e-06,,2016 only
+Ammunition and fireworks,,Hazardous materials,,5.0588381449773966e-05,,2016 only
+Unknown hazardous chemicals,,Hazardous materials,,0.00022562411344991782,,2016 only
+,Compostable paper product,,Paper,,0.01633016288203492,2023 only
+,"Glass deposit beer, soft drinks, water",,Glass,,0.0016303663528742186,2023 only
+,Vehicle Batteries,,Hazardous materials,,4.3751650331727775e-05,2023 only
+,Low-grade recyclable writing paper,,Paper,,0.00975388280352606,2023 only
+,Very small plastic bev. bottles  6 oz to < 8 oz,,Plastic,,5.227131966299031e-05,2023 only
+,Steel/bimetal- non deposit beverage cans,,Metal,,0.0,2023 only
+,Unknown chemicals,,Hazardous materials,,8.510935050306294e-05,2023 only
+,Other rigid plastic products not FSW,,Plastic,,0.014488889297429749,2023 only
+,Mixed Plastic/Materials rigid products,,Plastic,,0.014596429679632289,2023 only
+,Plastic other recyc. polyethylene film PKG+FSW,,Plastic,,0.011494852304540925,2023 only
+,Plastic film- other nonrecyc. film products,,Plastic,,0.004418866400627119,2023 only
+,Foil + pet food type cans,,Metal,,0.0010015733145209442,2023 only
+,Very large plastic bev. bottles > 5 gal,,Plastic,,6.60308017731433e-06,2023 only
+,Plastic other nonrecyclable film PKG+FSW,,Plastic,,0.01193353052240544,2023 only
+,Polyurethane carpet pad,,Other organics,,0.0027703303822916294,2023 only
+,No-deposit plastic beverage bottles,,Plastic,,0.0011936380378494641,2023 only
+,Wood crates and other PKG + FSW,,Other organics,,0.0017056201550081597,2023 only
+,"All other glass deposit (juice, etc.)",,Glass,,0.00032971713892019516,2023 only
+,E-cigarettes & vapes,,"Electronics, small appliances",,7.967633833226574e-05,2023 only
+,Compact fluorescents,,Hazardous materials,,2.986562236159166e-05,2023 only
+,Other plastic bottles 8 oz to 5 gallons,,Plastic,,0.003285254296898325,2023 only
+,"Not curb-OK plastic tubs, pails 8 oz to 2 gal",,Plastic,,0.007244384828500033,2023 only
+,Bulky rigid plastic packaging,,Plastic,,0.0017323225516074133,2023 only
+,Other cloth textiles,,Other organics,,0.012283139375413133,2023 only
+,Other consumer electronics,,"Electronics, small appliances",,0.0019485897941486218,2023 only
+,"Noncompost. Nonrecyc. Paper pkg, pwp, fsw",,Paper,,0.006855239172834121,2023 only
+,Garbage bags,,Plastic,,0.006269369163027937,2023 only
+,Reusable unpainted lumber,,Other organics,,0.00846652996855199,2023 only
+,"Deposit aluminum beer, soft drink, water",,Metal,,0.001058997080543768,2023 only
+,>2-5 Gal. Buckets/flower pots,,Plastic,,0.0024183019651921327,2023 only
+,"Curb-OK plastic tubs, pails 8 oz to 2 gal",,Plastic,,0.0006241103176164429,2023 only
+,Plastic recyclable polyethylene film products,,Plastic,,0.0006984629552436703,2023 only
+,"Steel/bimetal-deposit beer, soft drink, water",,Metal,,2.3913826455070998e-05,2023 only
+,Mixed metal/materials,,Metal,,0.015302098794162404,2023 only
+,Oil House Paint,,Hazardous materials,,0.0005271017308115196,2023 only
+,Small tubs 6+oz but <8 oz,,Plastic,,0.00016268267003397694,2023 only
+,Cedar shakes/shingles,,Other organics,,0.0004400090774725655,2023 only
+,Computer monitors,,"Electronics, small appliances",,1.1032273697987365e-05,2023 only
+,Ammunition/explosives,,Hazardous materials,,2.131142589590872e-05,2023 only
+,Polycoat-freezer-cups-plates,,Paper,,0.008368228826551955,2023 only
+,Low-grade recyclable paper products,,Paper,,0.0021131187656465242,2023 only
+,All other plastic deposit beverage,,Plastic,,0.0004042886005348739,2023 only
+,"Large Prunings > 2""",,Other organics,,0.00185203085021735,2023 only
+,Unpackaged nonedible animal food-related,,Other organics,,0.006441054613137381,2023 only
+,Mixed Textile/Materials,,Other organics,,0.013760795589357147,2023 only
+,Dirt/Soil/Sand,,Other inorganics,,0.022937200108165905,2023 only
+,Low-grade packaging+fsw paper,,Paper,,0.013451993641224609,2023 only
+,"Rigid plastic FSW excl RPC, cups",,Plastic,,0.0011514550179592708,2023 only
+,Glass no deposit beverage,,Glass,,0.003998337427870918,2023 only
+,"All other aluminum deposit (juice, etc.)",,Metal,,4.150826064928546e-05,2023 only
+,"All other steel/bimetal deposit (juice, etc.)",,Metal,,3.123848898871589e-05,2023 only
+,"Computer CPUs + phones >4""",,"Electronics, small appliances",,0.00032300261302831276,2023 only
+,"Compost. paper pkg, pwp, fsw",,Paper,,0.0005399760939283313,2023 only
+,Noncompost. Nonrecyc. paper products,,Paper,,0.006029969159098834,2023 only
+,"Small Prunings < 2""",,Other organics,,0.011171031980361961,2023 only
+,Wood Pallets,,Other organics,,0.018580429628983885,2023 only
+,"Other glass containers (bottles, jars)",,Glass,,0.003186138378695848,2023 only
+,Window glass,,Glass,,0.0027478051709980355,2023 only
+,Plastic deposit beer/soft drink,,Plastic,,0.00023123265967920191,2023 only
+,Block foam packaging,,Plastic,,0.0029473492264891626,2023 only
+,Rigid mixed plastic/matl PKG+FSW,,Plastic,,6.278070869611692e-05,2023 only
+,LED lights,,"Electronics, small appliances",,0.00012065640620427648,2023 only
+,Other medical waste,,Medical waste,,0.005721785715501392,2023 only
+,Aseptic Drinks,,Paper,,0.0004906949942996237,2023 only
+,"Unpackaged edible meat, eggs, dairy",,Other organics,,0.004529601379943583,2023 only
+,Mercury items,,Hazardous materials,,5.236841514898442e-06,2023 only
+,Shredded paper,,Paper,,0.0011842787731785598,2023 only
+,Other rigid plastic packaging,,Plastic,,0.004525825369233702,2023 only
+,Paper ceiling tiles,,Other organics,,0.0014089982456255902,2023 only
+,No deposit aluminum beverage cans,,Metal,,3.729057465823084e-06,2023 only
+,Sharps,,Medical waste,,3.6492880854298955e-05,2023 only
+,Latex House Paint,,Hazardous materials,,0.0012166680338166036,2023 only
+,Gable Top Beverage,,Paper,,0.0004910990676726286,2023 only
+,Reusable painted lumber,,Other organics,,0.0030786311781123912,2023 only
+,Clothing textiles,,Other organics,,0.009433673382257651,2023 only
+,Matresses & box springs & futons,,Other organics,,0.0074182805757253166,2023 only
+,Drugs covered under drug take-back,,Hazardous materials,,0.0002261654319976284,2023 only

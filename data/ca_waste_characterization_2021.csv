@@ -1,0 +1,27 @@
+level,material,pct_of_disposed,est_tons,packaging_flag,source_id
+class,Paper,15.5,6193825,,S14
+class,Plastic,13.7,5445299,,S14
+class,Glass,2.3,926822,,S14
+class,Metal,4.9,1960400,,S14
+class,Electronics,0.9,344267,,S14
+class,Organics,28.4,11305710,,S14
+class,Inerts and Other,12.0,4770238,,S14
+class,HHW,0.3,121346,,S14
+class,Special Waste,5.2,2071294,,S14
+class,Miscellaneous,16.9,6739781,,S14
+memo,Mixed Residue,9.5,3790656,,S14
+plastic,PETE Beverage Containers - CRV,0.6,240391,likely,S14
+plastic,PETE Bottles and Jars - Non-CRV,0.2,84250,likely,S14
+plastic,HDPE Beverage Containers - CRV,0.1,24042,likely,S14
+plastic,HDPE Bottles and Jars - Non-CRV,0.4,161107,likely,S14
+plastic,Expanded Polystyrene Packaging,0.2,86555,likely,S14
+plastic,Plastic Trash Bags,1.5,591581,no,S14
+plastic,Plastic Grocery and Other Merchandise Bags,0.6,231072,likely,S14
+plastic,Film Products - Non-Packaging,0.5,203940,no,S14
+plastic,Flexible Plastic Pouches,0.0,15464,likely,S14
+plastic,Non-Bag Commercial and Industrial Packaging Film,1.4,557528,likely,S14
+plastic,Other Film Bags and Plastic Mailing Pouches,0.4,155443,likely,S14
+plastic,Rigid Plastic Food Service Ware,1.3,503597,likely,S14
+plastic,Other Plastic Packaging,3.1,1247468,likely,S14
+plastic,Durable Plastic Items,2.3,901707,no,S14
+plastic,Remainder/Composite Plastic,1.1,441155,no,S14

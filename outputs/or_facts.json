@@ -1,0 +1,89 @@
+{
+ "plastic_pct": 10.67,
+ "paper_pct": 11.23,
+ "rma_covered_pct": 15.77,
+ "rma_covered_tons": 566088,
+ "rma_covered_tons_ci": [
+  514401,
+  611824
+ ],
+ "packaging_pct": 16.03,
+ "state_total_tons": 3589569,
+ "substreams_differing": [
+  "Self-haul",
+  "Dirty MRF residual",
+  "Residential routes",
+  "Mixed routes",
+  "Commercial routes",
+  "Compacting drop boxes"
+ ],
+ "paper_or_vs_ca_pct": [
+  14.5,
+  15.5
+ ],
+ "plastic_or_vs_ca_pct": [
+  13.0,
+  13.7
+ ],
+ "glass_or_vs_ca_pct": [
+  1.5,
+  2.3
+ ],
+ "metal_or_vs_ca_pct": [
+  5.3,
+  4.9
+ ],
+ "electronics_or_vs_ca_pct": [
+  1.0,
+  0.9
+ ],
+ "state_total_tons_2016": 3060520,
+ "packaging_pct_2016_2023": [
+  14.04,
+  16.03
+ ],
+ "hazardous_materials_pct_2016_2023": [
+  0.43,
+  0.55
+ ],
+ "medical_waste_pct_2016_2023": [
+  0.78,
+  0.58
+ ],
+ "electronics_pct_2016_2023": [
+  0.98,
+  1.08
+ ],
+ "glass_pct_2016_2023": [
+  2.33,
+  1.55
+ ],
+ "metal_pct_2016_2023": [
+  3.98,
+  5.15
+ ],
+ "water_and_residue_pct_2016_2023": [
+  7.92,
+  6.02
+ ],
+ "plastic_pct_2016_2023": [
+  8.87,
+  10.67
+ ],
+ "paper_pct_2016_2023": [
+  10.95,
+  11.23
+ ],
+ "other_inorganics_pct_2016_2023": [
+  13.85,
+  12.58
+ ],
+ "other_organics_pct_2016_2023": [
+  49.91,
+  50.59
+ ],
+ "classes_differing_2016_2023": [
+  "Glass",
+  "Plastic"
+ ]
+}

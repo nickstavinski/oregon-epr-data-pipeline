@@ -1,0 +1,14 @@
+check_name,passed,detail
+OR leaves sum to 1 in every sheet (corrected),True,1.1102230246251565e-16
+OR top-level classes sum to 1 (statewide),True,1.0
+OR collection substreams add to statewide tons (+/-0.1%),True,1.0
+OR cold + warm tons add to statewide tons (+/-0.1%),True,1.0
+OR RMA-covered + not covered = packaging + products + non-manufactured (+/-0.1 pt),True,RMA + not = 0.9398353293835963
+OR estimates inside their 90% intervals (published to 0.01 pt; >=99.5%),True,1.0
+"OR statewide covered tons match published figure (566,088 +/-1)",True,566088.1418775591
+OR 2016 leaves sum to 1 in every sheet (corrected),True,2.220446049250313e-16
+OR 2016 collection substreams add to statewide tons (+/-0.1%),True,1.0
+"OR 2016 and 2023 mapped classes: all 10 present, each year sums to 1",True,"10 classes; 2016 sum 1.0, 2023 sum 1.0"
+"CA 2021 class tons add to the published statewide total, 39,878,983 (+/-10 tons)",True,39878982
+CA 2021 plastic detail tons add to the plastic class (+/-10 tons),True,1
+every source_id in the data tables exists in sources.csv,True,all ids resolved

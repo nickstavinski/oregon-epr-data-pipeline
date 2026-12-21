@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oregon disposed waste, 2023</title>
+<style>
+/*FONTS*/
+:root{--bg:#fff;--card:#fff;--ink:#1b1f24;--ink2:#4b5563;--mute:#6b7280;--grid:#e5e7eb;--line:#cfd4da;--a:#440154;--b:#35b779;--tip:#1b1f24;--tipink:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#16181d;--card:#16181d;--ink:#e8eaee;--ink2:#b4bac4;--mute:#8b93a0;--grid:#2a2e36;--line:#3b414b;--a:#21918c;--b:#b5de2b;--tip:#e8eaee;--tipink:#16181d}}
+:root[data-theme=dark]{--bg:#16181d;--card:#16181d;--ink:#e8eaee;--ink2:#b4bac4;--mute:#8b93a0;--grid:#2a2e36;--line:#3b414b;--a:#21918c;--b:#b5de2b;--tip:#e8eaee;--tipink:#16181d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:920px;margin:0 auto;padding:20px 16px 32px}
+h1{font-size:20px;margin:0 0 4px;font-weight:600}
+.sub{color:var(--ink2);margin:0 0 14px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:0 0 18px;padding:10px 0;border-block:1px solid var(--grid)}
+.bar label{color:var(--ink2);font-size:13px;display:flex;gap:6px;align-items:center}
+select,.seg button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 8px}
+.seg{display:inline-flex}
+.seg button{border-radius:0;margin-left:-1px;cursor:pointer}
+.seg button:first-child{border-radius:6px 0 0 6px;margin:0}
+.seg button:last-child{border-radius:0 6px 6px 0}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section{margin:0 0 28px}
+h2{font-size:15px;margin:0 0 2px;font-weight:600}
+.note{color:var(--mute);font-size:12.5px;margin:0 0 8px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--ink2);margin:0 0 6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+svg{display:block;width:100%;overflow:visible}
+svg text{fill:var(--ink2);font-size:12px}
+svg .v{fill:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:right;padding:4px 8px;border-bottom:1px solid var(--grid)}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--ink2);font-weight:600}
+#tip{position:fixed;pointer-events:none;background:var(--tip);color:var(--tipink);padding:6px 9px;border-radius:6px;font-size:12.5px;line-height:1.35;max-width:260px;opacity:0;transition:opacity .08s;z-index:5}
+.tv{float:right;font-size:12px;background:none;border:0;color:var(--ink2);text-decoration:underline;cursor:pointer;padding:0}
+footer{color:var(--mute);font-size:12px;border-top:1px solid var(--grid);padding-top:10px}
+</style>
+</head>
+<body>
+<main>
+<h1>Oregon disposed waste, 2023</h1>
+<p class="sub">Share of landfilled tons by material, with 90% confidence intervals, and how much falls under Oregon's packaging EPR law (RMA).</p>
+<div class="bar">
+  <label>Substream <select id="sub"></select></label>
+  <label>Basis <span class="seg" id="basis"><button data-v="c" aria-pressed="true">Contamination-corrected</button><button data-v="f" aria-pressed="false">Field results</button></span></label>
+  <label>Show <span class="seg" id="mode"><button data-v="chart" aria-pressed="true">Chart</button><button data-v="table" aria-pressed="false">Table</button></span></label>
+</div>
+<section id="s1"><h2>What is in the garbage</h2><p class="note" id="n1"></p><div class="out"></div></section>
+<section id="s2"><h2>Share covered by the RMA, by substream</h2><p class="note">Dashed line is the statewide estimate. Green: interval does not overlap the statewide interval.</p>
+  <div class="bar" style="margin-top:0;border:0;padding:0 0 6px"><label>Measure <select id="scope"><option>RMA-covered</option><option>Packaging</option></select></label></div>
+  <div class="legend"><span><i style="background:var(--a)"></i>Overlaps statewide</span><span><i style="background:var(--b)"></i>Does not overlap</span></div><div class="out"></div></section>
+<section id="s3"><h2>Plastic, by item</h2><p class="note">Statewide, 15 largest items.</p>
+  <div class="legend"><span><i style="background:var(--a)"></i>Covered under the RMA</span><span><i style="background:var(--b)"></i>Not covered</span></div><div class="out"></div></section>
+<section id="s4"><h2>Oregon and California</h2><p class="note">Field results (the study's recommended basis for outside comparisons) against California's 2021 measurement. Different years and class definitions. Oregon bars show 90% intervals.</p>
+  <div class="legend"><span><i style="background:var(--a)"></i>Oregon 2023</span><span><i style="background:var(--b)"></i>California 2021</span></div><div class="out"></div></section>
+<section id="s6"><h2>2016 and 2023</h2><p class="note" id="n6"></p>
+  <div class="legend"><span><i style="background:var(--b)"></i>2016</span><span><i style="background:var(--a)"></i>2023</span></div><div class="out"></div></section>
+<section id="s5"><h2>Oregon fees next to disposed packaging</h2><p class="note">Context only. Fees apply to packaging supplied to the market, so disposed tons are not multiplied by them.</p><div class="out"></div></section>
+<footer>Source: Oregon DEQ 2023 Statewide Disposed Waste Composition Study (final) and 2016 Statewide Waste Composition Study; CalRecycle 2021 characterization; Circular Action Alliance 2025 Oregon fees. Estimates come from sampling, so small differences are within noise.</footer>
+</main>
+<div id="tip"></div>
+<script>
+const D=/*DATA*/;
+const $=s=>document.querySelector(s), pct=x=>(x*100).toFixed(x<0.01?2:1)+"%", tons=x=>Math.round(x).toLocaleString("en-US");
+const st={sub:"All substreams",basis:"c",mode:"chart",scope:"RMA-covered"};
+const nm=m=>D.names[m]||m;
+const tip=$("#tip");
+function showTip(e,html){tip.innerHTML=html;tip.style.opacity=1;const w=tip.offsetWidth;tip.style.left=Math.min(innerWidth-w-8,e.clientX+12)+"px";tip.style.top=(e.clientY+14)+"px"}
+const hideTip=()=>tip.style.opacity=0;
+const val=r=>st.basis=="c"?r.c:r.f, lo=r=>st.basis=="c"?r.cl:r.fl, hi=r=>st.basis=="c"?r.ch:r.fh;
+
+function hbar(host,rows,o={}){
+  const W=host.clientWidth||600, lab=Math.min(220,Math.max(W*.42,120)), rh=o.rh||26, H=rows.length*rh+22, pad=48;
+  const top=Math.max(...rows.map(r=>r.hi!=null?r.hi:r.v))*1.08, step=[.002,.005,.01,.02,.05,.1,.2].find(t=>top/t<=5)||.2, mx=Math.ceil(top/step)*step, x=v=>lab+(W-lab-pad)*v/mx;
+  let s=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="${o.label||""}">`;
+  for(let t=0;t<=mx+1e-9;t+=step){s+=`<line x1="${x(t)}" x2="${x(t)}" y1="0" y2="${H-18}" stroke="var(--grid)"/><text x="${x(t)}" y="${H-4}" text-anchor="middle">${pct(t)}</text>`}
+  if(o.ref!=null)s+=`<line x1="${x(o.ref)}" x2="${x(o.ref)}" y1="0" y2="${H-18}" stroke="var(--ink2)" stroke-dasharray="4 3"/>`;
+  rows.forEach((r,i)=>{
+    const y=i*rh+rh/2, c=r.color||"var(--a)", w=Math.max(1.5,x(r.v)-x(0));
+    s+=`<text x="${lab-8}" y="${y+4}" text-anchor="end">${r.label.length>lab/6.2?r.label.slice(0,Math.floor(lab/6.2)-1)+"…":r.label}</text>`;
+    s+=`<rect x="${x(0)}" y="${y-6}" width="${w}" height="12" rx="3" fill="${c}"/>`;
+    if(r.lo!=null)s+=`<g stroke="var(--ink)" stroke-width="1.2"><line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${y}" y2="${y}"/><line x1="${x(r.lo)}" x2="${x(r.lo)}" y1="${y-4}" y2="${y+4}"/><line x1="${x(r.hi)}" x2="${x(r.hi)}" y1="${y-4}" y2="${y+4}"/></g>`;
+    s+=`<text class="v" x="${x(r.hi!=null?r.hi:r.v)+6}" y="${y+4}">${pct(r.v)}</text>`;
+    s+=`<rect data-i="${i}" x="0" y="${i*rh}" width="${W}" height="${rh}" fill="transparent"/>`;
+  });
+  host.innerHTML=s+"</svg>";
+  host.querySelectorAll("rect[data-i]").forEach(el=>{const r=rows[+el.dataset.i];
+    el.onmousemove=e=>showTip(e,`<b>${r.label}</b><br>${pct(r.v)}${r.lo!=null?` (${pct(r.lo)} to ${pct(r.hi)})`:""}${r.extra?"<br>"+r.extra:""}`);el.onmouseleave=hideTip});
+}
+function table(host,head,body){host.innerHTML=`<table><thead><tr>${head.map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${body.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table>`}
+const ci=(a,b)=>a==null?"":`${pct(a)} to ${pct(b)}`;
+
+function draw(){
+  const T=st.mode=="table", bl=st.basis=="c"?"Contamination-corrected":"Field results";
+  // 1 classes
+  const c=D.classes.filter(r=>r.s==st.sub).sort((a,b)=>val(b)-val(a));
+  const tot=D.scope.find(r=>r.s==st.sub).n;
+  $("#n1").textContent=`${st.sub}: ${tons(tot)} tons represented. ${bl}.`;
+  const h1=$("#s1 .out");
+  T?table(h1,["Class","Share","90% interval","Tons (corrected)"],c.map(r=>[nm(r.m),pct(val(r)),ci(lo(r),hi(r)),r.tons==null?"":tons(r.tons)]))
+   :hbar(h1,c.map(r=>({label:nm(r.m),v:val(r),lo:lo(r),hi:hi(r),extra:r.tons!=null&&st.basis=="c"?tons(r.tons)+" tons":""})),{label:"Material classes"});
+  // 2 scope
+  const S=D.scope.filter(r=>r.scope==st.scope), ref=S.find(r=>r.s=="All substreams");
+  const rows2=S.filter(r=>r.s!="All substreams").map(r=>({r,label:r.s,v:val(r),lo:lo(r),hi:hi(r)}));
+  rows2.forEach(o=>{o.color=(o.lo<=hi(ref)&&o.hi>=lo(ref))?"var(--a)":"var(--b)"});
+  const h2=$("#s2 .out");
+  T?table(h2,["Substream","Share","90% interval","Statewide"],[["All substreams",pct(val(ref)),ci(lo(ref),hi(ref)),""]].concat(rows2.map(o=>[o.label,pct(o.v),ci(o.lo,o.hi),o.color.includes("--a")?"overlaps":"differs"])))
+   :hbar(h2,rows2,{ref:val(ref),label:st.scope+" share by substream"});
+  // 3 plastic
+  const p=D.plastic.slice().sort((a,b)=>val(b)-val(a)).slice(0,15);
+  const h3=$("#s3 .out");
+  T?table(h3,["Item","Share","90% interval","RMA"],p.map(r=>[r.m,pct(val(r)),ci(lo(r),hi(r)),r.rma=="RMA"?"covered":"not covered"]))
+   :hbar(h3,p.map(r=>({label:r.m,v:val(r),lo:lo(r),hi:hi(r),color:r.rma=="RMA"?"var(--a)":"var(--b)",extra:r.rma=="RMA"?"Covered under the RMA":"Not covered"})),{label:"Plastic items"});
+  // 4 vs CA
+  const h4=$("#s4 .out");
+  T?table(h4,["Class","Oregon 2023","Oregon 90% interval","California 2021"],D.vs_ca.map(r=>[r.m,pct(r.o),ci(r.ol,r.oh),pct(r.ca)]))
+   :hbar(h4,D.vs_ca.flatMap(r=>[{label:r.m+" (OR)",v:r.o,lo:r.ol,hi:r.oh},{label:r.m+" (CA)",v:r.ca,color:"var(--b)"}]),{rh:22,label:"Oregon and California class shares"});
+  // 6 2016 vs 2023 (statewide, contamination-corrected; independent of the substream and basis controls)
+  const [p16,p23]=D.trend_scope;
+  $("#n6").textContent=`Statewide, contamination-corrected (the same DEQ method both years). Disposal rose from ${tons(p16.n)} to ${tons(p23.n)} tons. Packaging: ${pct(p16.c)} (${ci(p16.cl,p16.ch)}) in 2016, ${pct(p23.c)} (${ci(p23.cl,p23.ch)}) in 2023. Products and non-manufactured are not compared because DEQ redefined them between studies. 2016 Metal excludes electronics, so it has no interval.`;
+  const h6=$("#s6 .out");
+  T?table(h6,["Class","2016","2016 90% interval","2023","2023 90% interval","Intervals"],D.trend.map(r=>[r.m,pct(r.a),ci(r.al,r.ah),pct(r.b),ci(r.bl,r.bh),r.ov==null?"":(r.ov?"overlap":"do not overlap")]))
+   :hbar(h6,D.trend.flatMap(r=>[{label:r.m.replace("Electronics, small appliances","Electronics")+" (2016)",v:r.a,lo:r.al,hi:r.ah,color:"var(--b)",extra:tons(r.at)+" tons"},{label:r.m.replace("Electronics, small appliances","Electronics")+" (2023)",v:r.b,lo:r.bl,hi:r.bh,extra:tons(r.bt)+" tons"+(r.ov===false?"<br>Intervals do not overlap":"")}]),{rh:22,label:"2016 and 2023 class shares"});
+  // 5 fees
+  table($("#s5 .out"),["Material","Disposed packaging, tons","2025 fee, cents/lb"],D.fees.map(r=>[r.m,tons(r.t),r.lo==r.hi?r.lo.toFixed(1):`${r.lo.toFixed(1)} to ${r.hi.toFixed(1)}`]));
+}
+const sel=$("#sub");[...new Set(D.classes.map(r=>r.s))].forEach(s=>sel.add(new Option(s,s)));
+sel.onchange=()=>{st.sub=sel.value;draw()};$("#scope").onchange=e=>{st.scope=e.target.value;draw()};
+for(const id of ["basis","mode"])$("#"+id).onclick=e=>{const b=e.target.closest("button");if(!b)return;st[id=="basis"?"basis":"mode"]=b.dataset.v;$("#"+id).querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()};
+let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(draw,120)});
+draw();
+</script>
+</body>
+</html>
