@@ -58,4 +58,4 @@ Tables are saved to `outputs/marts/` and figures to `outputs/figures/`. Data sou
 
 Related to my research on plastics recycling:
 
-- Stavinski *et al.*, *Environ. Sci.: Adv.* (2023). [doi:10.1039/d3va00111c](https://doi.org/10.1039/d3va00111c)
+- Stavinski, N.; Maheshkar, V.; Thomas, S.; Dantu, K.; Velarde, L. Mid-Infrared Spectroscopy and Machine Learning for Postconsumer Plastics Recycling. *Environ. Sci.: Adv.* **2023**, *2* (8), 1099–1109. DOI: [10.1039/d3va00111c](https://doi.org/10.1039/d3va00111c)
