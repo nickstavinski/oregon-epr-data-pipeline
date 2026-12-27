@@ -1,4 +1,4 @@
-# Recycling Data Pipeline Development: Oregon Packaging Waste & Oregon EPR Law
+# Quantifying Recycling Law Coverage: Oregon
 
 Oregon's extended producer responsibility (EPR) packaging law makes producers responsible for the packaging material they sell. This portfolio project turns the state's 2016 and 2023 waste studies into verified tabulated data and an outcome dashboard. The goal of this work is to report the waste classes and quantities that Oregon's EPR law covered and how it has changed over time.
 

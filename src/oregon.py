@@ -14,8 +14,8 @@ SHEETS_2023 = {
     "S23ROD": ("Loose drop boxes", "collection"),
     "S23SelfHaul": ("Self-haul", "collection"),
     "S23MRF": ("Dirty MRF residual", "collection"),
-    "S23Cold": ("Cold season (Oct-Mar)", "season"),
-    "S23Warm": ("Warm season (Apr-Sep)", "season"),
+    "S23Cold": ("Cold season / Oct-Mar", "season"),
+    "S23Warm": ("Warm season / Apr-Sep", "season"),
 }
 
 # Same layout as 2023 except the total-tons cell and the first data row
@@ -29,8 +29,8 @@ SHEETS_2016 = {
     "F16TOTSHR": ("Self-haul", "collection"),
     "F16TOTMRF": ("Dirty MRF residual", "collection"),
     "F16TOTSPS": ("Special purpose landfill", "collection"),
-    "F16TOTC": ("Cold season (Oct-Mar)", "season"),
-    "F16TOTW": ("Warm season (Apr-Sep)", "season"),
+    "F16TOTC": ("Cold season / Oct-Mar", "season"),
+    "F16TOTW": ("Warm season / Apr-Sep", "season"),
 }
 
 # Rows whose font does not match their role in the 2016 workbook

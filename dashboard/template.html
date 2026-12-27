@@ -117,13 +117,13 @@ function draw(){
   // 4 vs CA
   const h4=$("#s4 .out");
   T?table(h4,["Class","Oregon 2023","Oregon 90% interval","California 2021"],D.vs_ca.map(r=>[r.m,pct(r.o),ci(r.ol,r.oh),pct(r.ca)]))
-   :hbar(h4,D.vs_ca.flatMap(r=>[{label:r.m+" (OR)",v:r.o,lo:r.ol,hi:r.oh},{label:r.m+" (CA)",v:r.ca,color:"var(--b)"}]),{rh:22,label:"Oregon and California class shares"});
+   :hbar(h4,D.vs_ca.flatMap(r=>[{label:r.m+" / OR",v:r.o,lo:r.ol,hi:r.oh},{label:r.m+" / CA",v:r.ca,color:"var(--b)"}]),{rh:22,label:"Oregon and California class shares"});
   // 6 2016 vs 2023 (statewide, contamination-corrected; independent of the substream and basis controls)
   const [p16,p23]=D.trend_scope;
   $("#n6").textContent=`Statewide, contamination-corrected (the same DEQ method both years). Disposal rose from ${tons(p16.n)} to ${tons(p23.n)} tons. Packaging: ${pct(p16.c)} (${ci(p16.cl,p16.ch)}) in 2016, ${pct(p23.c)} (${ci(p23.cl,p23.ch)}) in 2023. Products and non-manufactured are not compared because DEQ redefined them between studies. 2016 Metal excludes electronics, so it has no interval.`;
   const h6=$("#s6 .out");
   T?table(h6,["Class","2016","2016 90% interval","2023","2023 90% interval","Intervals"],D.trend.map(r=>[r.m,pct(r.a),ci(r.al,r.ah),pct(r.b),ci(r.bl,r.bh),r.ov==null?"":(r.ov?"overlap":"do not overlap")]))
-   :hbar(h6,D.trend.flatMap(r=>[{label:r.m.replace("Electronics, small appliances","Electronics")+" (2016)",v:r.a,lo:r.al,hi:r.ah,color:"var(--b)",extra:tons(r.at)+" tons"},{label:r.m.replace("Electronics, small appliances","Electronics")+" (2023)",v:r.b,lo:r.bl,hi:r.bh,extra:tons(r.bt)+" tons"+(r.ov===false?"<br>Intervals do not overlap":"")}]),{rh:22,label:"2016 and 2023 class shares"});
+   :hbar(h6,D.trend.flatMap(r=>[{label:r.m.replace("Electronics, small appliances","Electronics")+" / 2016",v:r.a,lo:r.al,hi:r.ah,color:"var(--b)",extra:tons(r.at)+" tons"},{label:r.m.replace("Electronics, small appliances","Electronics")+" / 2023",v:r.b,lo:r.bl,hi:r.bh,extra:tons(r.bt)+" tons"+(r.ov===false?"<br>Intervals do not overlap":"")}]),{rh:22,label:"2016 and 2023 class shares"});
   // 5 fees
   table($("#s5 .out"),["Material","Disposed packaging, tons","2025 fee, cents/lb"],D.fees.map(r=>[r.m,tons(r.t),r.lo==r.hi?r.lo.toFixed(1):`${r.lo.toFixed(1)} to ${r.hi.toFixed(1)}`]));
 }
